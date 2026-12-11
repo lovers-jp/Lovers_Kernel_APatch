@@ -1,6 +1,6 @@
 # Lovers_Kernel_Apatch｜Release ダウンロード統計
 
-集計日（日本時間）：**2026-12-10**
+集計日（日本時間）：**2026-12-12**
 
 **全添付ファイルの累計ダウンロード数：54 回**
 
@@ -11,16 +11,16 @@
 | Lovers Kernel Tuner APK | 12 |
 | その他の添付ファイル | 0 |
 
-集計対象：**44 ファイル** ／ 前回記録日：**2026-12-09**
-前回記録からの増加：**+4**
+集計対象：**44 ファイル** ／ 前回記録日：**2026-12-10**
+前回記録からの増加：**+0**
 
 ## リリース・ファイル別内訳
 
 | リリース | 種類 | ファイル | 累計DL数 | 前回記録比 |
 |---|---|---|---:|---:|
-| 2026121000 | APatch / SuSFS ZIP | apatch-susfs-control-v2.4.0-webui-20261130.zip | 1 | — |
-| 2026121000 | Kernel (boot.img / boot.zip) | boot.zip | 2 | — |
-| 2026121000 | Lovers Kernel Tuner APK | Lovers-Kernel-Tuner-v1.7.2.apk | 1 | — |
+| 2026121000 | APatch / SuSFS ZIP | apatch-susfs-control-v2.4.0-webui-20261130.zip | 1 | +0 |
+| 2026121000 | Kernel (boot.img / boot.zip) | boot.zip | 2 | +0 |
+| 2026121000 | Lovers Kernel Tuner APK | Lovers-Kernel-Tuner-v1.7.2.apk | 1 | +0 |
 | 2026120500 | Kernel (boot.img / boot.zip) | boot.zip | 0 | +0 |
 | 2026120500 | Lovers Kernel Tuner APK | Lovers-Kernel-Tuner-v1.7.0.apk | 2 | +0 |
 | 2026120400 | APatch / SuSFS ZIP | apatch-susfs-control-v2.4.0-webui-20261130.zip | 1 | +0 |
